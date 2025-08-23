@@ -5,8 +5,8 @@ function sendEmail(event) {
         email: document.getElementById('email').value,
         message: document.getElementById('message').value
     };
-    const serviceID = "";
-const templateID = "";
+    const serviceID = "service_aq9pllj";
+const templateID = "template_0zmuppa";
     emailjs.send(serviceID, templateID,params)
         .then(
             res => {
